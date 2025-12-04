@@ -43,7 +43,7 @@ class GameNotifier extends StateNotifier<GameState> {
 
     // Unlock next level if this is the highest unlocked level
     int newUnlockedLevels = state.unlockedLevels;
-    if (levelId == state.unlockedLevels && levelId < 3) { // Max 3 levels for now
+    if (levelId == state.unlockedLevels && levelId < 10) { // Max 10 levels
       newUnlockedLevels++;
     }
 

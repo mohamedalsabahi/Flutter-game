@@ -4,6 +4,8 @@ import 'app.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  // Initialize Audio (Fire and forget)
+  // AudioManager.init(); 
   runApp(
     const ProviderScope(
       child: BloodHeroesApp(),
